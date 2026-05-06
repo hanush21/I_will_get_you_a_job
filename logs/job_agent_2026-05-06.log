@@ -1,0 +1,158 @@
+2026-05-06 15:00:01.289 | INFO     | __main__:run:123 - AI Job Agent starting …
+2026-05-06 15:00:01.522 | INFO     | cv.loader:scan:34 - Found CV: English-CV2026.pdf (169 KB)
+2026-05-06 15:00:01.524 | INFO     | cv.normalizer:process:27 - Processing CV: English-CV2026.pdf
+2026-05-06 15:00:01.524 | DEBUG    | cv.parser:extract_text:34 - Sending English-CV2026.pdf to OCR.space …
+2026-05-06 15:00:04.278 | DEBUG    | cv.parser:extract_text:48 - OCR extracted 3827 chars from English-CV2026.pdf
+2026-05-06 15:00:21.394 | SUCCESS  | cv.normalizer:process:45 - CV structured: Richard Hernández | English-CV2026.pdf
+2026-05-06 15:01:59.786 | INFO     | browser.driver:launch:67 - Browser launched (persistent context)
+2026-05-06 15:01:59.786 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/feed/
+2026-05-06 15:08:06.607 | DEBUG    | browser.driver:goto:80 - → https://www.indeed.com/account/login
+2026-05-06 15:08:16.096 | INFO     | browser.indeed:ensure_logged_in:35 - Indeed: session active
+2026-05-06 15:08:16.096 | DEBUG    | browser.driver:goto:80 - → https://www.infojobs.net/candidate/cv/my-cv.xhtml
+2026-05-06 15:08:23.380 | INFO     | browser.infojobs:ensure_logged_in:30 - InfoJobs: already logged in
+2026-05-06 15:08:23.390 | INFO     | __main__:run:191 - === Loop 1 ===
+2026-05-06 15:08:23.392 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/search/?keywords=React+Developer&location=remote%2C+hybrid+%2C+office&f_LF=f_AL&sortBy=DD
+2026-05-06 15:08:34.571 | INFO     | browser.linkedin:search_jobs:67 - LinkedIn: collected 7 jobs (page 1)
+2026-05-06 15:08:37.578 | INFO     | jobs.scraper:search:49 - linkedin: found 7 jobs for 'React Developer'
+2026-05-06 15:08:37.580 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/view/4408850426/?eBP=NON_CHARGEABLE_CHANNEL&refId=cXxwikgPtUr4r%2FuaMiPodw%3D%3D&trackingId=jNb6r%2B24NrA9awSDIJnygA%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:09:17.920 | INFO     | jobs.matcher:evaluate:26 - [APPLY] React Developer | Remote
+React Developer | Remote @ Crossing Hurdles | score=75 conf=0.85 | The candidate has strong React experience and relevant frontend skills, and the role is remote, matching location preferences.
+2026-05-06 15:09:17.920 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/view/4408850426/?eBP=NON_CHARGEABLE_CHANNEL&refId=cXxwikgPtUr4r%2FuaMiPodw%3D%3D&trackingId=jNb6r%2B24NrA9awSDIJnygA%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:09:34.403 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/view/4408851301/?eBP=NON_CHARGEABLE_CHANNEL&refId=cXxwikgPtUr4r%2FuaMiPodw%3D%3D&trackingId=b7KfqmCAColpvxhsJqR9dg%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:10:15.793 | INFO     | jobs.matcher:evaluate:26 - [APPLY] JavaScript Developer | Remote
+JavaScript Developer | Remote @ Crossing Hurdles | score=75 conf=0.85 | The candidate has strong frontend experience with React, JavaScript, and relevant skills like Node.js and Next.js, matching the JavaScript Developer role. Remote work is preferred and the salary expectation is flexible.
+2026-05-06 15:10:15.794 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/view/4408851301/?eBP=NON_CHARGEABLE_CHANNEL&refId=cXxwikgPtUr4r%2FuaMiPodw%3D%3D&trackingId=b7KfqmCAColpvxhsJqR9dg%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:10:30.408 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/view/4408815810/?eBP=NON_CHARGEABLE_CHANNEL&refId=cXxwikgPtUr4r%2FuaMiPodw%3D%3D&trackingId=RiNQAFcvb0%2F1Nzcd%2ByxNEg%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:11:09.423 | INFO     | jobs.matcher:evaluate:26 - [SKIP] Remote Senior JavaScript/React Engineer – AI Training (US-based)
+Remote Senior JavaScript/React Engineer – AI Training (US-based) with verification @ Turing | score=20 conf=0.95 | The candidate is a junior-level React developer with limited experience, while the job requires senior-level expertise and is US-based; the salary expectation is also below typical senior roles.
+2026-05-06 15:11:09.434 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/view/4408672673/?eBP=NON_CHARGEABLE_CHANNEL&refId=cXxwikgPtUr4r%2FuaMiPodw%3D%3D&trackingId=rIXSWWMyRfsZcg9TavAWyg%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:11:48.689 | INFO     | jobs.matcher:evaluate:26 - [SKIP] Lead React Native Web & Mobile Developer
+Lead React Native Web & Mobile Developer with verification @ Yochana | score=30 conf=0.90 | The candidate's experience and skills are more aligned with a senior or lead role, and the job posting requires a Lead React Native Web & Mobile Developer, which is a senior position. Additionally, the candidate's salary expectation of 24000 is significantly lower than typical for such a role, indicating a mismatch.
+2026-05-06 15:11:48.700 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/view/4388223034/?eBP=NON_CHARGEABLE_CHANNEL&refId=cXxwikgPtUr4r%2FuaMiPodw%3D%3D&trackingId=BXHyxUfqWuN7XGZw5y7crw%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:12:27.581 | INFO     | jobs.matcher:evaluate:26 - [SKIP] JavaScript Developer | $55/hr Remote
+JavaScript Developer | $55/hr Remote @ Crossing Hurdles | score=30 conf=0.90 | The candidate's experience and skills are more aligned with a senior frontend role, and the job posting is for a JavaScript Developer at $55/hr, which is significantly above the candidate's salary expectation of 24000 (likely annual).
+2026-05-06 15:12:27.593 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/view/4385251525/?eBP=NON_CHARGEABLE_CHANNEL&refId=cXxwikgPtUr4r%2FuaMiPodw%3D%3D&trackingId=MeWKMucP4p8Uka7KHRJVeA%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:13:07.964 | INFO     | jobs.matcher:evaluate:26 - [APPLY] Javascript Developer (React/Vue/Angular) | Remote
+Javascript Developer (React/Vue/Angular) | Remote @ Crossing Hurdles | score=75 conf=0.80 | The candidate has strong React experience and relevant frontend skills, and the role is remote, matching location preference.
+2026-05-06 15:13:07.965 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/view/4385251525/?eBP=NON_CHARGEABLE_CHANNEL&refId=cXxwikgPtUr4r%2FuaMiPodw%3D%3D&trackingId=MeWKMucP4p8Uka7KHRJVeA%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:13:22.190 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/view/4399672493/?eBP=NON_CHARGEABLE_CHANNEL&refId=cXxwikgPtUr4r%2FuaMiPodw%3D%3D&trackingId=6xLn4FWmOsMHY87UAmxaWw%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:14:01.782 | INFO     | jobs.matcher:evaluate:26 - [SKIP] Sr. Node.JS Developer
+Sr. Node.JS Developer with verification @ Affinity | score=25 conf=0.95 | The candidate's experience and skills are primarily in frontend development (React, Flutter) and junior-level, while the job requires senior Node.js expertise, which is not a strong match.
+2026-05-06 15:14:01.790 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/search/?keywords=Software+Engineer+junior&location=remote%2C+hybrid+%2C+office&f_LF=f_AL&sortBy=DD
+2026-05-06 15:14:08.225 | INFO     | browser.linkedin:search_jobs:67 - LinkedIn: collected 11 jobs (page 1)
+2026-05-06 15:14:11.226 | INFO     | jobs.scraper:search:49 - linkedin: found 11 jobs for 'Software Engineer junior'
+2026-05-06 15:14:11.228 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/view/4408494515/?eBP=NON_CHARGEABLE_CHANNEL&refId=HMxMPIfErtUz9yizZcHerw%3D%3D&trackingId=LtWVzxvpXSpV%2BkKS3BcRCA%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:14:53.291 | INFO     | jobs.matcher:evaluate:26 - [SKIP] Junior Data Scientist
+Junior Data Scientist @ Why Hiring | score=15 conf=0.95 | The candidate's profile is focused on front-end development and does not match the required data science skills for this role.
+2026-05-06 15:14:53.302 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/view/4403922179/?eBP=NON_CHARGEABLE_CHANNEL&refId=HMxMPIfErtUz9yizZcHerw%3D%3D&trackingId=XJ1gJ9Nl4nSSTEuwEC8QJw%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:15:34.746 | INFO     | jobs.matcher:evaluate:26 - [APPLY] Junior Software Engineer (TypeScript) | $42/hr Remote
+Junior Software Engineer (TypeScript) | $42/hr Remote @ Crossing Hurdles | score=75 conf=0.85 | The candidate has strong frontend experience with React and TypeScript-related skills, and the remote location matches their preference, though the salary expectation is lower than the offered $42/hr.
+2026-05-06 15:15:34.747 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/view/4403922179/?eBP=NON_CHARGEABLE_CHANNEL&refId=HMxMPIfErtUz9yizZcHerw%3D%3D&trackingId=XJ1gJ9Nl4nSSTEuwEC8QJw%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:15:49.997 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/collections/recommended/?currentJobId=4399516382&eBP=CwEAAAGd_WyQogzXX_Ngz_9kXGYA-y6p_dhd_hHcON56R3zbvVR9Y98QoXgcSI6WWwi2TIQ-LRaOKfWZSJDVZtiJviIxd0nHw6uB3et5LshThyc2wORFVuGZyrDCjpDGjZWyI_ZippcPpaK6Rzw9c-QsTNBBO4dXroF5BztOWUpnFi_A0ydpTqIdiFnc2S_ufAsriXV7XPnQMfsjiJeFNOf_uCheVHLGJsIZpEX-ki208p_6oLRIwTTDrIzbg6mpB3CAvwBKVN7rqyvm2f9DQHKSIoEbLeCnQNjoHXY6rtRT41FOfqxk5LOVwe3poIzMRwoOofOg3VMP2bj5tmdw1N3OAER2n1zWubzsio-GWslqtX0PqwBIHGgWXddKvqkvLsMU8rsy1UpUpDWzSgran4xhId4Q0szJH4QVXGogBBKv7rVdUjf8-RFTR7WPaYpKYuMBVhmldVw7kVM4BxMJ6hRPSHvrhiRdTssfIw&refId=0r1JtKgAZJSBY98X2XiQJw%3D%3D&trackingId=AMapxGJeE0sXTZlh8uVZ3w%3D%3D
+2026-05-06 15:16:01.272 | INFO     | jobs.matcher:evaluate:26 - [SKIP] Ingénieur Full Stack/Ingénieure Full Stack @ Groupe KEY CONSULTING | score=15 conf=0.90 | The job requires a senior Full Stack developer with 3+ years of experience in PHP Symfony and Angular, while the candidate is a junior frontend developer with no PHP or Angular experience and only B1 English.
+2026-05-06 15:16:01.282 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/collections/recommended/?currentJobId=4410700915&eBP=CwEAAAGd_WyQorgByWie9_Of7ZW0pmlU2BR8D3OUHp0E2yu5ZnWOZ1AOx9fC2omt0YrMOjws0Rh96Aa0x6BmNEyRtQ5RjEChK_nidl7uwQxKhnaB8wm9TtGP6irFdYfsUt5x8QCGgjbdlOrL_yKeSofTaeASu9aPJU82631gXi3s0fO6bIvTv9vYzOcqQjTUXOdQG4-ndJfUScj6RR8OyhNNFeE97U-oEJ8EUxLH_slpoS9ir3Q4N7BH75OxPcZgRwSIQLsFFMt_b5O_gqvVS7psBihAAyjyHsxBfLkpxoqookm6jt5jaOyWb6nghnWijvVaJiZRO5-kV5NoTNI9oQsOUD7vugTejvFVaMCcqlu3LgWamwPxERVVlH7BgqeHCQ7l5TPajzrD9YLMcjUcVedYlORtV_QbGDkoG4SyONf7CenJWPmi2NH4VNoJ0kMCe7s93G1mOZ_Eb5xn89IsgobsTRmifOu-XHAgkg&refId=0r1JtKgAZJSBY98X2XiQJw%3D%3D&trackingId=bHf4%2Fby7f95Z9vEvz0xTWA%3D%3D
+2026-05-06 15:16:13.103 | INFO     | jobs.matcher:evaluate:26 - [SKIP] Ingeniero/a Desarrollo Python @ Arelance | score=35 conf=0.85 | The role requires 4-5 years of backend Python experience with FastAPI/Flask/Django and Kafka, but the candidate is a junior frontend developer with limited backend exposure and only B1 English (B2 required).
+2026-05-06 15:16:13.113 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/collections/recommended/?currentJobId=4408245424&eBP=CwEAAAGd_WyQog-o9f-a1XOBKODieNPZKoigjIS1JbkX_nFvtsdZnUxcYpN3p1WRcBh5bb2Fkpx7bEhnShxogS2GLt5s4sSH7iQTQQG-BrimmNz2epc8g_E9eqCRZfCSsScH1mfK1IR-tPpbJoaqwk5PIbcd_lV5MtOS0jvPI5M9wMVdkQ71cbN_Hxjc2QIbWwkEZeE4xC5Cmo2wgJ9G87WJJwb6xpK4V8EU5zZXuB23_83PQUN-MKthYX3x34U4po4QSPcm-BupNVyh8gc2lm51ePKeTVJa4gO7UPmGBN4hNhv98MeIyzHOxVGp3poLPA8IPr_oY3QjGFWFgHwnWcUx3ONwTAPEPTneVJ_Zd-XrOZ-wI_3_snFCsIkCAASCeGgzgy_V9lg1cGDTQepcnCl4LolTyVoXRdr8R5j95k625pbDl7QTpPoVdhMyT4jNyw0&refId=0r1JtKgAZJSBY98X2XiQJw%3D%3D&trackingId=u8HNcMjLYMO4Jeh9EIX8cA%3D%3D
+2026-05-06 15:16:23.830 | INFO     | jobs.matcher:evaluate:26 - [SKIP] FullStack Developer (React&Python) @ agap2 España | score=40 conf=0.85 | The candidate has only about 2 years of relevant experience, while the job requires 5+ years of software engineering experience, and the English level (B1) is below the conversational requirement.
+2026-05-06 15:16:23.840 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/search/?alertAction=viewjobs&currentJobId=4410571228&eBP=NON_CHARGEABLE_CHANNEL&f_LF=f_AL&keywords=Software%20Engineer%20junior&location=remote%2C%20hybrid%20%2C%20office&origin=JOBS_HOME_JOB_ALERTS&originToLandingJobPostings=4410571228%2C4408410857%2C4408841499&refId=%2FuUJDHqPQNwo6nMDIPkbfg%3D%3D&savedSearchId=7302238474&sortBy=DD&trackingId=7j4sIWOmy5kCqrHv0jWEew%3D%3D
+2026-05-06 15:16:38.283 | INFO     | jobs.matcher:evaluate:26 - [SKIP] Web Designer & Developer @ EDIBS | score=30 conf=0.85 | The role requires 2-5 years of WordPress experience and focuses on web design/marketing, while the candidate is a frontend developer with no WordPress experience and a junior React focus.
+2026-05-06 15:16:38.294 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/search/?alertAction=viewjobs&currentJobId=4408410857&eBP=NON_CHARGEABLE_CHANNEL&f_LF=f_AL&keywords=Software%20Engineer%20junior&location=remote%2C%20hybrid%20%2C%20office&origin=JOBS_HOME_JOB_ALERTS&originToLandingJobPostings=4410571228%2C4408410857%2C4408841499&refId=%2FuUJDHqPQNwo6nMDIPkbfg%3D%3D&savedSearchId=7302238474&sortBy=DD&trackingId=kSt2ltDOmdk7L3O8TDydhA%3D%3D
+2026-05-06 15:16:51.049 | INFO     | jobs.matcher:evaluate:26 - [SKIP] Back End Developer @ Digital Waffle | score=20 conf=0.95 | The candidate's experience and skills are primarily in front-end development, while the job requires a senior back-end developer with 5+ years of Node.js experience and a strong back-end tech stack (MongoDB, Redis, GCP, Kubernetes).
+2026-05-06 15:16:51.058 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/search/?alertAction=viewjobs&currentJobId=4408841499&eBP=NON_CHARGEABLE_CHANNEL&f_LF=f_AL&keywords=Software%20Engineer%20junior&location=remote%2C%20hybrid%20%2C%20office&origin=JOBS_HOME_JOB_ALERTS&originToLandingJobPostings=4410571228%2C4408410857%2C4408841499&refId=%2FuUJDHqPQNwo6nMDIPkbfg%3D%3D&savedSearchId=7302238474&sortBy=DD&trackingId=E3kf83WxuvXyzHb4I8aUmQ%3D%3D
+2026-05-06 15:17:02.562 | INFO     | jobs.matcher:evaluate:26 - [SKIP] Full Stack Developer | Remote @ Crossing Hurdles | score=30 conf=0.90 | The job requires strong experience with Python, Rust, GoLang, Java, or Node.js for full-stack development, but the candidate's primary expertise is frontend (React) with only basic Python and no backend depth, and the hourly rate ($60-$120) far exceeds the salary expectation of $24,000/year.
+2026-05-06 15:17:02.572 | INFO     | __main__:run:210 - linkedin: hourly limit hit mid-loop
+2026-05-06 15:17:02.572 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/search/?keywords=Python+Developer&location=remote%2C+hybrid+%2C+office&f_LF=f_AL&sortBy=DD
+2026-05-06 15:17:11.347 | INFO     | browser.linkedin:search_jobs:67 - LinkedIn: collected 7 jobs (page 1)
+2026-05-06 15:17:14.357 | INFO     | jobs.scraper:search:49 - linkedin: found 7 jobs for 'Python Developer'
+2026-05-06 15:17:14.358 | INFO     | __main__:run:210 - linkedin: hourly limit hit mid-loop
+2026-05-06 15:17:14.359 | DEBUG    | browser.driver:goto:80 - → https://www.indeed.com/jobs?q=React+Developer&l=remote%2C+hybrid+%2C+office&sort=date
+2026-05-06 15:17:29.648 | INFO     | jobs.scraper:search:49 - indeed: found 0 jobs for 'React Developer'
+2026-05-06 15:17:29.648 | DEBUG    | browser.driver:goto:80 - → https://www.indeed.com/jobs?q=Software+Engineer+junior&l=remote%2C+hybrid+%2C+office&sort=date
+2026-05-06 15:17:47.783 | INFO     | jobs.scraper:search:49 - indeed: found 0 jobs for 'Software Engineer junior'
+2026-05-06 15:17:47.783 | DEBUG    | browser.driver:goto:80 - → https://www.indeed.com/jobs?q=Python+Developer&l=remote%2C+hybrid+%2C+office&sort=date
+2026-05-06 15:18:05.134 | INFO     | jobs.scraper:search:49 - indeed: found 0 jobs for 'Python Developer'
+2026-05-06 15:18:05.135 | DEBUG    | browser.driver:goto:80 - → https://www.infojobs.net/jobsearch/search-results/list.xhtml?keyword=React+Developer&province=remote%2C+hybrid+%2C+office&sortBy=PUBLICATION_DATE
+2026-05-06 15:18:22.939 | INFO     | jobs.scraper:search:49 - infojobs: found 0 jobs for 'React Developer'
+2026-05-06 15:18:22.939 | DEBUG    | browser.driver:goto:80 - → https://www.infojobs.net/jobsearch/search-results/list.xhtml?keyword=Software+Engineer+junior&province=remote%2C+hybrid+%2C+office&sortBy=PUBLICATION_DATE
+2026-05-06 15:34:23.735 | INFO     | __main__:run:123 - AI Job Agent starting …
+2026-05-06 15:34:23.920 | INFO     | cv.loader:scan:34 - Found CV: English-CV2026.pdf (169 KB)
+2026-05-06 15:34:23.922 | INFO     | cv.normalizer:process:24 - CV cache hit: English-CV2026.pdf
+2026-05-06 15:35:06.065 | INFO     | browser.driver:launch:67 - Browser launched (persistent context)
+2026-05-06 15:35:06.065 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/feed/
+2026-05-06 15:35:43.492 | DEBUG    | browser.driver:goto:80 - → https://www.indeed.com/account/login
+2026-05-06 15:35:55.109 | INFO     | browser.indeed:ensure_logged_in:35 - Indeed: session active
+2026-05-06 15:35:55.109 | DEBUG    | browser.driver:goto:80 - → https://www.infojobs.net/candidate/cv/my-cv.xhtml
+2026-05-06 15:36:02.478 | INFO     | browser.infojobs:ensure_logged_in:30 - InfoJobs: already logged in
+2026-05-06 15:36:02.488 | INFO     | __main__:run:191 - === Loop 1 ===
+2026-05-06 15:36:02.490 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/search/?keywords=React+Developer&location=hybrid%2C+remote%2C+office&f_LF=f_AL&sortBy=DD
+2026-05-06 15:36:12.959 | INFO     | browser.linkedin:search_jobs:68 - LinkedIn: collected 7 jobs (page 1)
+2026-05-06 15:36:15.972 | INFO     | jobs.scraper:search:49 - linkedin: found 7 jobs for 'React Developer'
+2026-05-06 15:36:15.973 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/view/4408850426/?eBP=NON_CHARGEABLE_CHANNEL&refId=l%2BLElmt7QcSfyquvuISoww%3D%3D&trackingId=4IUPHg%2F4GdTeBmS782HtgQ%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:36:57.514 | DEBUG    | jobs.matcher:evaluate:22 - Already applied: React Developer | Remote
+React Developer | Remote @ Crossing Hurdles
+2026-05-06 15:36:57.525 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/view/4408851301/?eBP=NON_CHARGEABLE_CHANNEL&refId=l%2BLElmt7QcSfyquvuISoww%3D%3D&trackingId=vWsvZxSuKRQG8w5QbYNt7Q%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:37:37.472 | DEBUG    | jobs.matcher:evaluate:22 - Already applied: JavaScript Developer | Remote
+JavaScript Developer | Remote @ Crossing Hurdles
+2026-05-06 15:37:37.483 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/view/4408815810/?eBP=NON_CHARGEABLE_CHANNEL&refId=l%2BLElmt7QcSfyquvuISoww%3D%3D&trackingId=JBVcC40v5410rXQAbWU3SA%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:38:14.505 | DEBUG    | jobs.matcher:evaluate:22 - Already applied: Remote Senior JavaScript/React Engineer – AI Training (US-based)
+Remote Senior JavaScript/React Engineer – AI Training (US-based) with verification @ Turing
+2026-05-06 15:38:14.515 | DEBUG    | browser.driver:goto:80 - → https://www.linkedin.com/jobs/view/4408672673/?eBP=NON_CHARGEABLE_CHANNEL&refId=l%2BLElmt7QcSfyquvuISoww%3D%3D&trackingId=JByqqqQzWy%2Fv50FneppD6w%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:50:59.471 | INFO     | __main__:run:123 - AI Job Agent starting …
+2026-05-06 15:50:59.665 | INFO     | cv.loader:scan:34 - Found CV: English-CV2026.pdf (169 KB)
+2026-05-06 15:50:59.666 | INFO     | cv.normalizer:process:24 - CV cache hit: English-CV2026.pdf
+2026-05-06 15:51:17.366 | INFO     | browser.driver:launch:67 - Browser launched (persistent context)
+2026-05-06 15:51:17.366 | DEBUG    | browser.driver:goto:86 - → https://www.linkedin.com/feed/
+2026-05-06 15:51:35.862 | DEBUG    | browser.driver:goto:86 - → https://www.indeed.com/account/login
+2026-05-06 15:51:46.483 | INFO     | browser.indeed:ensure_logged_in:35 - Indeed: session active
+2026-05-06 15:51:46.484 | DEBUG    | browser.driver:goto:86 - → https://www.infojobs.net/candidate/cv/my-cv.xhtml
+2026-05-06 15:51:52.624 | INFO     | browser.infojobs:ensure_logged_in:30 - InfoJobs: already logged in
+2026-05-06 15:51:52.633 | INFO     | __main__:run:191 - === Loop 1 ===
+2026-05-06 15:51:52.635 | DEBUG    | browser.driver:goto:86 - → https://www.linkedin.com/jobs/search/?keywords=React+Developer&location=all&f_LF=f_AL&sortBy=DD
+2026-05-06 15:51:58.360 | INFO     | browser.linkedin:search_jobs:68 - LinkedIn: collected 7 jobs (page 1)
+2026-05-06 15:52:01.372 | INFO     | jobs.scraper:search:49 - linkedin: found 7 jobs for 'React Developer'
+2026-05-06 15:52:01.374 | DEBUG    | browser.driver:goto:86 - → https://www.linkedin.com/jobs/view/4408842565/?eBP=NON_CHARGEABLE_CHANNEL&refId=gqVaUSeb96vHUZahi7ryFQ%3D%3D&trackingId=CeCrQFBRZUz0wKFave5rhg%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:52:44.024 | INFO     | jobs.matcher:evaluate:26 - [APPLY] React Developer | Remote
+React Developer | Remote @ Crossing Hurdles | score=80 conf=0.85 | The candidate has extensive React experience, including leading front-end development and building scalable applications, which aligns well with the React Developer role. The remote location is acceptable, and while the salary expectation is lower than typical US rates, it may be negotiable.
+2026-05-06 15:52:44.024 | DEBUG    | browser.driver:goto:86 - → https://www.linkedin.com/jobs/view/4408842565/?eBP=NON_CHARGEABLE_CHANNEL&refId=gqVaUSeb96vHUZahi7ryFQ%3D%3D&trackingId=CeCrQFBRZUz0wKFave5rhg%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:52:50.767 | DEBUG    | browser.linkedin:apply:153 - LinkedIn apply: url=https://www.linkedin.com/jobs/view/4408842565/?eBP=NON_CHARGEABLE_CHANNEL&trk=fl  title=React Developer | Remote | Crossing Hurdles | LinkedIn
+2026-05-06 15:53:10.806 | DEBUG    | browser.linkedin:apply:172 - LinkedIn: CSS selectors missed, trying JS button finder
+2026-05-06 15:53:10.808 | INFO     | browser.linkedin:apply:193 - LinkedIn: no Easy Apply for 'React Developer | Remote
+React Developer | Remote' — skipping. Buttons on page: ['Ir al contenido principal', 'Inicio', 'Yo', 'Para negocios', 'Guardar', '… más', 'Seguir', '… más', 'Me interesa']
+2026-05-06 15:53:15.511 | DEBUG    | browser.driver:goto:86 - → https://www.linkedin.com/jobs/view/4408844437/?eBP=NON_CHARGEABLE_CHANNEL&refId=gqVaUSeb96vHUZahi7ryFQ%3D%3D&trackingId=oHfiTx1IuYu%2FP7ld0TnIhw%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:53:55.882 | INFO     | jobs.matcher:evaluate:26 - [APPLY] JavaScript Developer | Remote
+JavaScript Developer | Remote @ Crossing Hurdles | score=80 conf=0.85 | The candidate has strong frontend experience with React and JavaScript, and the role is remote, which aligns with their location preference.
+2026-05-06 15:53:55.883 | DEBUG    | browser.driver:goto:86 - → https://www.linkedin.com/jobs/view/4408844437/?eBP=NON_CHARGEABLE_CHANNEL&refId=gqVaUSeb96vHUZahi7ryFQ%3D%3D&trackingId=oHfiTx1IuYu%2FP7ld0TnIhw%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:54:02.237 | DEBUG    | browser.linkedin:apply:153 - LinkedIn apply: url=https://www.linkedin.com/jobs/view/4408844437/?eBP=NON_CHARGEABLE_CHANNEL&trk=fl  title=JavaScript Developer | Remote | Crossing Hurdles | LinkedIn
+2026-05-06 15:54:22.286 | DEBUG    | browser.linkedin:apply:172 - LinkedIn: CSS selectors missed, trying JS button finder
+2026-05-06 15:54:22.288 | INFO     | browser.linkedin:apply:193 - LinkedIn: no Easy Apply for 'JavaScript Developer | Remote
+JavaScript Developer | Remote' — skipping. Buttons on page: ['Ir al contenido principal', 'Inicio', 'Yo', 'Para negocios', 'Guardar', '… más', 'Seguir', '… más', 'Me interesa']
+2026-05-06 15:54:24.964 | DEBUG    | browser.driver:goto:86 - → https://www.linkedin.com/jobs/view/4408463242/?eBP=NON_CHARGEABLE_CHANNEL&refId=gqVaUSeb96vHUZahi7ryFQ%3D%3D&trackingId=6Z4X%2BJazuQG8f%2FLEQu3g7w%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 15:54:42.239 | DEBUG    | browser.driver:close:74 - Browser context close error (expected on Ctrl+C): BrowserContext.close: Connection closed while reading from the driver
+2026-05-06 15:54:42.244 | INFO     | browser.driver:close:80 - Browser closed
+2026-05-06 15:54:42.244 | INFO     | __main__:run:257 - AI Job Agent stopped.
+2026-05-06 16:27:22.740 | INFO     | __main__:run:123 - AI Job Agent starting …
+2026-05-06 16:27:22.937 | INFO     | cv.loader:scan:34 - Found CV: English-CV2026.pdf (169 KB)
+2026-05-06 16:27:22.939 | INFO     | cv.normalizer:process:24 - CV cache hit: English-CV2026.pdf
+2026-05-06 16:27:49.648 | INFO     | browser.driver:launch:67 - Browser launched (persistent context)
+2026-05-06 16:27:49.649 | DEBUG    | browser.driver:goto:86 - → https://www.linkedin.com/feed/
+2026-05-06 16:28:06.348 | DEBUG    | browser.driver:goto:86 - → https://www.indeed.com/account/login
+2026-05-06 16:28:17.563 | INFO     | browser.indeed:ensure_logged_in:35 - Indeed: session active
+2026-05-06 16:28:17.563 | DEBUG    | browser.driver:goto:86 - → https://www.infojobs.net/candidate/cv/my-cv.xhtml
+2026-05-06 16:28:24.859 | INFO     | browser.infojobs:ensure_logged_in:30 - InfoJobs: already logged in
+2026-05-06 16:28:24.864 | INFO     | __main__:run:191 - === Loop 1 ===
+2026-05-06 16:28:24.866 | DEBUG    | browser.driver:goto:86 - → https://www.linkedin.com/jobs/search/?keywords=React+Developer&location=hybrid%2C+remote%2C+office&f_LF=f_AL&sortBy=DD
+2026-05-06 16:28:34.185 | INFO     | browser.linkedin:search_jobs:68 - LinkedIn: collected 7 jobs (page 1)
+2026-05-06 16:28:37.190 | INFO     | jobs.scraper:search:49 - linkedin: found 7 jobs for 'React Developer'
+2026-05-06 16:28:37.192 | DEBUG    | browser.driver:goto:86 - → https://www.linkedin.com/jobs/view/4408850426/?eBP=NON_CHARGEABLE_CHANNEL&refId=g%2BAjkYLdZ%2FClD%2BVeHr2xgA%3D%3D&trackingId=ETICOYpp3USImGgi%2FUBJug%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 16:31:25.168 | DEBUG    | jobs.matcher:evaluate:22 - Already applied: React Developer | Remote
+React Developer | Remote @ Crossing Hurdles
+2026-05-06 16:31:25.173 | DEBUG    | browser.driver:goto:86 - → https://www.linkedin.com/jobs/view/4408851301/?eBP=NON_CHARGEABLE_CHANNEL&refId=g%2BAjkYLdZ%2FClD%2BVeHr2xgA%3D%3D&trackingId=A3QvDf9V%2BaBoXI4TkqAVzw%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 16:34:11.512 | DEBUG    | jobs.matcher:evaluate:22 - Already applied: JavaScript Developer | Remote
+JavaScript Developer | Remote @ Crossing Hurdles
+2026-05-06 16:34:11.520 | DEBUG    | browser.driver:goto:86 - → https://www.linkedin.com/jobs/view/4408815810/?eBP=NON_CHARGEABLE_CHANNEL&refId=g%2BAjkYLdZ%2FClD%2BVeHr2xgA%3D%3D&trackingId=%2FXHPuf%2F51s03quBmXokcqA%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 16:37:00.478 | DEBUG    | jobs.matcher:evaluate:22 - Already applied: Remote Senior JavaScript/React Engineer – AI Training (US-based)
+Remote Senior JavaScript/React Engineer – AI Training (US-based) with verification @ Turing
+2026-05-06 16:37:00.485 | DEBUG    | browser.driver:goto:86 - → https://www.linkedin.com/jobs/view/4408672673/?eBP=NON_CHARGEABLE_CHANNEL&refId=g%2BAjkYLdZ%2FClD%2BVeHr2xgA%3D%3D&trackingId=iF0uLr2x7%2BtqFqlK%2FRzDbA%3D%3D&trk=flagship3_search_srp_jobs
+2026-05-06 16:38:17.340 | DEBUG    | browser.driver:close:74 - Browser context close error (expected on Ctrl+C): BrowserContext.close: Connection closed while reading from the driver
+2026-05-06 16:38:17.347 | INFO     | browser.driver:close:80 - Browser closed
+2026-05-06 16:38:17.347 | INFO     | __main__:run:266 - AI Job Agent stopped.

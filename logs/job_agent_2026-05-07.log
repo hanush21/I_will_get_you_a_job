@@ -1,0 +1,49 @@
+2026-05-07 01:02:31.410 | INFO     | __main__:run:123 - AI Job Agent starting …
+2026-05-07 01:02:31.610 | INFO     | cv.loader:scan:34 - Found CV: English-CV2026.pdf (169 KB)
+2026-05-07 01:02:31.611 | INFO     | cv.normalizer:process:24 - CV cache hit: English-CV2026.pdf
+2026-05-07 01:03:00.089 | INFO     | browser.driver:launch:67 - Browser launched (persistent context)
+2026-05-07 01:03:00.089 | DEBUG    | browser.driver:goto:86 - → https://www.infojobs.net/candidate/cv/my-cv.xhtml
+2026-05-07 01:03:08.506 | INFO     | browser.infojobs:ensure_logged_in:37 - InfoJobs: already logged in
+2026-05-07 01:03:08.513 | INFO     | __main__:run:191 - === Loop 1 ===
+2026-05-07 01:03:08.515 | DEBUG    | browser.driver:goto:86 - → https://www.infojobs.net/ofertas-trabajo/?keyword=React+Developer&province=0&sortby=date
+2026-05-07 01:03:44.008 | WARNING  | browser.infojobs:search_jobs:58 - InfoJobs: 0 cards on page 1. URL: https://www.infojobs.net/
+2026-05-07 01:03:44.010 | DEBUG    | browser.infojobs:search_jobs:66 - InfoJobs job-like links found: ['https://www.infojobs.net/ofertas-trabajo', 'https://www.infojobs.net/ofertas-trabajo', 'https://www.infojobs.net/ofertas-trabajo/salario-35000', 'https://www.infojobs.net/ofertas-trabajo/media-jornada', 'https://www.infojobs.net/ofertas-trabajo/teletrabajo', 'https://www.infojobs.net/ofertas-trabajo/empleo-directivos', 'https://www.infojobs.net/ofertas-trabajo', 'https://www.infojobs.net/ofertas-trabajo/madrid/madrid', 'https://www.infojobs.net/ofertas-trabajo/barcelona/barcelona', 'https://www.infojobs.net/ofertas-trabajo/valencia/valencia']
+2026-05-07 01:03:44.010 | INFO     | jobs.scraper:search:49 - infojobs: found 0 jobs for 'React Developer'
+2026-05-07 01:03:44.010 | DEBUG    | browser.driver:goto:86 - → https://www.infojobs.net/ofertas-trabajo/?keyword=Software+Engineer+junior&province=0&sortby=date
+2026-05-07 01:04:19.142 | WARNING  | browser.infojobs:search_jobs:58 - InfoJobs: 0 cards on page 1. URL: https://www.infojobs.net/candidate/candidate-login/candidate-login.xhtml
+2026-05-07 01:04:19.144 | DEBUG    | browser.infojobs:search_jobs:66 - InfoJobs job-like links found: ['https://adevinta-spain.ofertas-trabajo.infojobs.net/', 'https://www.infojobs.net/ofertas-empleo']
+2026-05-07 01:04:19.144 | INFO     | jobs.scraper:search:49 - infojobs: found 0 jobs for 'Software Engineer junior'
+2026-05-07 01:04:19.144 | DEBUG    | browser.driver:goto:86 - → https://www.infojobs.net/ofertas-trabajo/?keyword=Python+Developer&province=0&sortby=date
+2026-05-07 01:04:57.182 | WARNING  | browser.infojobs:search_jobs:58 - InfoJobs: 0 cards on page 1. URL: https://www.infojobs.net/candidate/candidate-login/candidate-login.xhtml
+2026-05-07 01:04:57.183 | DEBUG    | browser.infojobs:search_jobs:66 - InfoJobs job-like links found: ['https://adevinta-spain.ofertas-trabajo.infojobs.net/', 'https://www.infojobs.net/ofertas-empleo']
+2026-05-07 01:04:57.183 | INFO     | jobs.scraper:search:49 - infojobs: found 0 jobs for 'Python Developer'
+2026-05-07 01:04:57.184 | INFO     | __main__:run:254 - Loop complete. Waiting 300s before next sweep …
+2026-05-07 01:09:57.195 | INFO     | __main__:run:191 - === Loop 2 ===
+2026-05-07 01:09:57.196 | DEBUG    | browser.driver:goto:86 - → https://www.infojobs.net/ofertas-trabajo/?keyword=React+Developer&province=0&sortby=date
+2026-05-07 01:09:57.198 | ERROR    | jobs.scraper:search:52 - infojobs search failed: Page.goto: Target page, context or browser has been closed
+2026-05-07 01:09:57.198 | DEBUG    | browser.driver:goto:86 - → https://www.infojobs.net/ofertas-trabajo/?keyword=Software+Engineer+junior&province=0&sortby=date
+2026-05-07 01:09:57.199 | ERROR    | jobs.scraper:search:52 - infojobs search failed: Page.goto: Target page, context or browser has been closed
+2026-05-07 01:09:57.199 | DEBUG    | browser.driver:goto:86 - → https://www.infojobs.net/ofertas-trabajo/?keyword=Python+Developer&province=0&sortby=date
+2026-05-07 01:09:57.199 | ERROR    | jobs.scraper:search:52 - infojobs search failed: Page.goto: Target page, context or browser has been closed
+2026-05-07 01:09:57.200 | INFO     | __main__:run:254 - Loop complete. Waiting 300s before next sweep …
+2026-05-07 01:10:00.195 | INFO     | browser.driver:close:80 - Browser closed
+2026-05-07 01:10:00.195 | INFO     | __main__:run:266 - AI Job Agent stopped.
+2026-05-07 01:15:16.065 | INFO     | __main__:run:123 - AI Job Agent starting …
+2026-05-07 01:15:16.254 | INFO     | cv.loader:scan:34 - Found CV: English-CV2026.pdf (169 KB)
+2026-05-07 01:15:16.255 | INFO     | cv.normalizer:process:24 - CV cache hit: English-CV2026.pdf
+2026-05-07 01:15:29.452 | INFO     | browser.driver:launch:92 - Browser launched (isolated Chromium) — profile: ./browser_data
+2026-05-07 01:15:29.452 | DEBUG    | browser.driver:goto:111 - → https://www.infojobs.net/candidate/cv/my-cv.xhtml
+2026-05-07 01:15:34.518 | INFO     | browser.infojobs:ensure_logged_in:37 - InfoJobs: already logged in
+2026-05-07 01:15:34.524 | INFO     | __main__:run:191 - === Loop 1 ===
+2026-05-07 01:15:34.526 | DEBUG    | browser.driver:goto:111 - → https://www.infojobs.net/ofertas-trabajo/?keyword=React+Developer&province=0&sortby=date
+2026-05-07 01:15:34.787 | ERROR    | jobs.scraper:search:52 - infojobs search failed: Page.goto: net::ERR_ABORTED at https://www.infojobs.net/ofertas-trabajo/?keyword=React+Developer&province=0&sortby=date
+Call log:
+  - navigating to "https://www.infojobs.net/ofertas-trabajo/?keyword=React+Developer&province=0&sortby=date", waiting until "domcontentloaded"
+
+2026-05-07 01:15:34.787 | DEBUG    | browser.driver:goto:111 - → https://www.infojobs.net/ofertas-trabajo/?keyword=Software+Engineer+junior&province=0&sortby=date
+2026-05-07 01:16:02.487 | ERROR    | jobs.scraper:search:52 - infojobs search failed: Page.evaluate: Target page, context or browser has been closed
+2026-05-07 01:16:02.488 | DEBUG    | browser.driver:goto:111 - → https://www.infojobs.net/ofertas-trabajo/?keyword=Python+Developer&province=0&sortby=date
+2026-05-07 01:16:02.488 | ERROR    | jobs.scraper:search:52 - infojobs search failed: Page.goto: Target page, context or browser has been closed
+2026-05-07 01:16:02.490 | INFO     | __main__:run:254 - Loop complete. Waiting 300s before next sweep …
+2026-05-07 01:16:09.076 | INFO     | browser.driver:close:105 - Browser closed
+2026-05-07 01:16:09.077 | INFO     | __main__:run:266 - AI Job Agent stopped.
